@@ -1,5 +1,3 @@
-# Create a Bootable Windows USB from Ubuntu
-
 This guide provides step-by-step instructions on how to create a bootable Windows USB drive using Ubuntu. The tool used for this process is **WoeUSB**, which allows you to easily write Windows ISO files to USB drives.
 
 ## Prerequisites
