@@ -27,6 +27,7 @@ sudo apt install woeusb
 
 With WoeUSB installed, you can now create your bootable USB drive. 
 `sudo woeusb --device [PATH_TO_WIN11_ISO] [USB_DEVICE]`
+
 Replace [PATH_TO_WIN11_ISO] with the path to your Windows ISO file and [USB_DEVICE] with the identifier for your USB drive (e.g., /dev/sdb).
 
 **Example:**
