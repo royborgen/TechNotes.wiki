@@ -16,19 +16,20 @@ To install WoeUSB, first, you need to add the repository maintained by Tom's Har
 sudo add-apt-repository ppa:tomtomtom/woeusb -y
 ```
 
-### 1. Install WoeUSB
+### 2. Install WoeUSB
 After adding the repository, you can install WoeUSB using the following command:
 ```
 sudo apt update
 sudo apt install woeusb
 ```
+
 ### 3. Create the Bootable USB Drive
 
-With WoeUSB installed, you can now create your bootable USB drive. Replace [PATH_TO_WIN11_ISO] with the path to your Windows ISO file and [USB_DEVICE] with the identifier for your USB drive (e.g., /dev/sdb).
+With WoeUSB installed, you can now create your bootable USB drive. 
 `sudo woeusb --device [PATH_TO_WIN11_ISO] [USB_DEVICE]`
+Replace [PATH_TO_WIN11_ISO] with the path to your Windows ISO file and [USB_DEVICE] with the identifier for your USB drive (e.g., /dev/sdb).
 
 **Example: **
-Here’s an example of how to create a bootable USB using a Windows 11 ISO file:
 ```
 sudo woeusb --device ./Win11_23H2_EnglishInternational_x64v2.iso /dev/sdb
 ```
