@@ -35,21 +35,20 @@ sudo woeusb --device ./Win11_23H2_EnglishInternational_x64v2.iso /dev/sdb
 ```
 
 _Note: Make sure to replace /dev/sdb with the correct device path of your USB drive. You can find USB device by running lsblk in the terminal._
-_Important Notes_
 
-**    Data Loss: This process will erase all data on the USB drive. Make sure to back up any important files before proceeding.**
-    **USB Drive Format: Ensure that your USB drive is formatted properly (FAT32 is generally recommended for Windows installations).**
-    **Run as Root: You may need to run the commands as a superuser, so use sudo where necessary.**
+**Data Loss: This process will erase all data on the USB drive. Make sure to back up any important files before proceeding.**
+**USB Drive Format: Ensure that your USB drive is formatted properly (FAT32 is generally recommended for Windows installations).**
+**Run as Root: You may need to run the commands as a superuser, so use sudo where necessary.**
 
 ### Troubleshooting
 
 If you encounter any issues during installation or while creating the bootable USB, consider checking:
 
-*     The WoeUSB GitHub repository for updates or issues.
-*     Your USB device permissions.
-*     That you are using the correct paths for the ISO and USB device.
+* The WoeUSB GitHub repository for updates or issues.
+* Your USB device permissions. The tool needs to run as root (sudo)
+* That you are using the correct paths for the ISO and USB device.
 
 ### Acknowledgements
 
-    * Tom's Hardware for providing the WoeUSB repository.
-*     The WoeUSB development team for maintaining the tool.
+* Tom's Hardware for providing the WoeUSB repository.
+* The WoeUSB development team for maintaining the tool.
