@@ -2,7 +2,7 @@ This guide provides step-by-step instructions on how to create a bootable Window
 
 ## Prerequisites
 
-- A Linux-based operating system (Ubuntu or derivatives are recommended)
+- A Debian-based Linux operating system (Ubuntu or derivatives are recommended)
 - A Windows ISO file (e.g., Windows 11)
 - A USB drive (ensure that you back up any important data as this process will erase the drive)
 
