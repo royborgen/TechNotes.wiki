@@ -34,7 +34,7 @@ Replace [PATH_TO_WIN11_ISO] with the path to your Windows ISO file and [USB_DEVI
 sudo woeusb --device ./Win11_23H2_EnglishInternational_x64v2.iso /dev/sdb
 ```
 
-_Note: Make sure to replace /dev/sdb with the correct device path of your USB drive. You can find this by running lsblk in the terminal._
+_Note: Make sure to replace /dev/sdb with the correct device path of your USB drive. You can find USB device by running lsblk in the terminal._
 _Important Notes_
 
 **    Data Loss: This process will erase all data on the USB drive. Make sure to back up any important files before proceeding.**
