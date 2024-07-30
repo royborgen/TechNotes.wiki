@@ -14,24 +14,32 @@ This guide provides step-by-step instructions on how to create a bootable Window
 
 To install WoeUSB, first, you need to add the repository maintained by Tom's Hardware. Open your terminal and run the following command:
 
-```bash
+```
 sudo add-apt-repository ppa:tomtomtom/woeusb -y
+```
 
 ### 1. Install WoeUSB
 After adding the repository, you can install WoeUSB using the following command:
-
-> sudo apt update
-> sudo apt install woeusb
-
+```
+sudo apt update
+sudo apt install woeusb
+```
 ### 3. Create the Bootable USB Drive
 
 Here's a structured README.md file for your GitHub project that outlines the steps for creating a bootable Windows USB from Linux using WoeUSB:
 
-markdown
-
 # Create a Bootable Windows USB from Linux
 
-This guide provides step-by-step instructions on how to create a bootable Windows USB drive using Linux. The tool used for this process is **WoeUSB**, which allows you to easily write Windows ISO files to USB drives.
+With WoeUSB installed, you can now create your bootable USB drive. Replace [PATH_TO_WIN11_ISO] with the path to your Windows ISO file and [USB_DEVICE] with the identifier for your USB drive (e.g., /dev/sdb).
+
+sudo woeusb --device [PATH_TO_WIN11_ISO] [USB_DEVICE]
+
+Example
+
+Here’s an example of how to create a bootable USB using a Windows 11 ISO file:
+```
+sudo woeusb --device ./Win11_23H2_EnglishInternational_x64v2.iso /dev/sdb
+```
 
 ## Prerequisites
 
@@ -66,11 +74,9 @@ sudo woeusb --device [PATH_TO_WIN11_ISO] [USB_DEVICE]
 Example
 
 Here’s an example of how to create a bootable USB using a Windows 11 ISO file:
-
-bash
-
+```
 sudo woeusb --device ./Win11_23H2_EnglishInternational_x64v2.iso /dev/sdb
-
+```
 Note: Make sure to replace /dev/sdb with the correct device path of your USB drive. You can find this by running lsblk in the terminal.
 Important Notes
 
