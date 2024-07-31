@@ -41,7 +41,7 @@ _Note: Make sure to replace /dev/sdb with the correct device path of your USB dr
 **USB Drive Format: Ensure that your USB drive is formatted properly (FAT32 is generally recommended for Windows installations).**
 **Run as Root: You may need to run the commands as a superuser, so use sudo where necessary.**
 
-### Troubleshooting
+## Troubleshooting
 
 If you encounter any issues during installation or while creating the bootable USB, consider checking:
 
@@ -49,7 +49,7 @@ If you encounter any issues during installation or while creating the bootable U
 * Your USB device permissions. The tool needs to run as root (sudo)
 * That you are using the correct paths for the ISO and USB device.
 
-### Acknowledgements
+## Acknowledgements
 
 * Tom's Hardware for providing the WoeUSB repository.
 * The WoeUSB development team for maintaining the tool.
