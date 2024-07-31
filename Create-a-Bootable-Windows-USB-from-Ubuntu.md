@@ -1,10 +1,12 @@
 This guide provides step-by-step instructions on how to create a bootable Windows USB drive using Ubuntu. The tool used for this process is **WoeUSB**, which allows you to easily write Windows ISO files to USB drives.
 
+
 ## Prerequisites
 
 - A Debian-based Linux operating system (Ubuntu or derivatives are recommended)
 - A Windows ISO file (e.g., Windows 11)
 - A USB drive (ensure that you back up any important data as this process will erase the drive)
+
 
 ## Installation Steps
 
@@ -22,6 +24,7 @@ After adding the repository, you can install WoeUSB using the following command:
 sudo apt update
 sudo apt install woeusb
 ```
+
 
 ### 3. Create the Bootable USB Drive
 
@@ -41,6 +44,7 @@ _Note: Make sure to replace /dev/sdb with the correct device path of your USB dr
 **USB Drive Format: Ensure that your USB drive is formatted properly (FAT32 is generally recommended for Windows installations).**
 **Run as Root: You may need to run the commands as a superuser, so use sudo where necessary.**
 
+
 ## Troubleshooting
 
 If you encounter any issues during installation or while creating the bootable USB, consider checking:
@@ -48,6 +52,7 @@ If you encounter any issues during installation or while creating the bootable U
 * The WoeUSB GitHub repository for updates or issues.
 * Your USB device permissions. The tool needs to run as root (sudo)
 * That you are using the correct paths for the ISO and USB device.
+
 
 ## Acknowledgements
 
