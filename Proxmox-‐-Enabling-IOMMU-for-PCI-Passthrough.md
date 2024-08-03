@@ -18,11 +18,12 @@ update-grub
 
 ## 3. Add the vfio modules to /etc/modules
 
+```
 vfio
 vfio_iommu_type1
 vfio_pci
 vfio_virqfd
-
+```
 
 
 ## 4. IOMMU interrupt remapping
