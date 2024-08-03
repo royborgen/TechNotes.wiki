@@ -1,5 +1,3 @@
-# Workaround for RDP Connection Issues on Ubuntu
-
 This workaround allows you to connect to an Ubuntu server via RDP. The issue is related to a certificate mismatch, where the hostname and domain in the certificate do not match the hostname and domain you're trying to connect to. By default, the certificate isn't trusted, as it's issued by GNOME. Setting the above option allows the connection to proceed despite the mismatch.
 
 1. On your client, create a new RDP connection and save it. 
