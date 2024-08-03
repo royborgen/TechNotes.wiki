@@ -140,8 +140,8 @@ me@ubuntu:~$ sudo reboot
 
 
 ## Enlarging the Filesystem
-```
 You can enlarge the filesystem with resize2fs on a mounted partition.
+```
 me@ubuntu:~$ df -h
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda1        91G   86G   12M 100% /
