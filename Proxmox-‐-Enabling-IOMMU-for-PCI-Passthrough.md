@@ -2,13 +2,13 @@
 
 On the line `GRUB_CMDLINE_LINUX_DEFAULT`, add after the flag `quiet` two more flags:
 
-### For Intel CPU
+**For Intel CPU**
 
-intel_iommu=on iommu=pt
+`intel_iommu=on iommu=pt`
 
-### For AMD CPU
+**For AMD CPU**
 
-amd_iommu=on iommu=pt
+`amd_iommu=on iommu=pt`
 
 
 ## 2. Update grub
