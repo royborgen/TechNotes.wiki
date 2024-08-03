@@ -140,7 +140,7 @@ me@ubuntu:~$ sudo reboot
 ```
 
 ## 2. Enlarging the Filesystem
-
+```
 You can enlarge the filesystem with resize2fs on a mounted partition.
 me@ubuntu:~$ df -h
 Filesystem      Size  Used Avail Use% Mounted on
@@ -165,9 +165,9 @@ tmpfs           1.6G  696K  1.6G   1% /run
 none            5.0M     0  5.0M   0% /run/lock
 none            3.9G  152K  3.9G   1% /run/shm
 none            100M   36K  100M   1% /run/user
-
+```
 Slight catch: After rebooting the swap space wasn’t active. Turned out you need to run mkswap, adjust /etc/fstab to the new UUID and turn the swap on
-
+```
 me@ubuntu:~$ sudo mkswap /dev/sda5 
 Setting up swapspace version 1, size = 8384508 KiB
 no label, UUID=141d401a-b49d-4a96-9b85-c130cb0de40a
@@ -176,5 +176,5 @@ me@ubuntu:~$ sudo swapon --all --verbose
 swapon on /dev/sda5
 swapon: /dev/sda5: found swap signature: version 1, page-size 4, same byte order
 swapon: /dev/sda5: pagesize=4096, swapsize=8585740288, devsize=8585741312
-
+```
 Edit /etc/fstab to replace the UUID for the old swap partition with the new one from mkswap.
