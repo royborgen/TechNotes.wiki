@@ -1,4 +1,4 @@
-## Edit /etc/default/grub
+## 1. Edit /etc/default/grub
 
 On the line `GRUB_CMDLINE_LINUX_DEFAULT`, add after the flag `quiet` two more flags:
 
@@ -10,9 +10,8 @@ intel_iommu=on iommu=pt
 
 amd_iommu=on iommu=pt
 
-The second flag allows higher performance when using SR-IOV VFs.
 
-## Update grub
+## 2. Update grub
 
 update-grub
 
