@@ -43,13 +43,13 @@ Run the command below. Replace `01:00` with whatever number was next to your GPU
 
 Doing this should output your GPU card's Vendor IDs, usually one ID for the GPU and one ID for the Audio bus. It'll look a little something like this:
 
-```01:00.0 0000:10de:1b81 (rev a1)
-01:00.1 0000:10de:10f0 (rev a1)```
+```
+01:00.0 0000:10de:1b81 (rev a1)
+01:00.1 0000:10de:10f0 (rev a1)
+```
 
 What we want to keep are these vendor id codes: `10de:1b81` and `10de:10f0`.
-
 Now we add the GPU's vendor id's to the VFIO (remember to replace the id's with your own!):
-
 `echo "options vfio-pci ids=10de:1b81,10de:10f0 disable_vga=1"> /etc/modprobe.d/vfio.conf`
 
 ## 6. Update initramfs:
