@@ -4,7 +4,7 @@ This guide covers the steps to resize partitions and the filesystem on an Ubuntu
 
 You can use `fdisk` to change the partition table while the system is running.
 
-#### Steps:
+**Steps:**
 1. **Delete the primary partition**
 2. **Delete the extended partition**
 3. **Create a new primary partition** starting at the same sector as the original, but with a larger size (leaving some space for swap)
