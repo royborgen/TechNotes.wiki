@@ -177,4 +177,4 @@ swapon on /dev/sda5
 swapon: /dev/sda5: found swap signature: version 1, page-size 4, same byte order
 swapon: /dev/sda5: pagesize=4096, swapsize=8585740288, devsize=8585741312
 ```
-Edit /etc/fstab to replace the UUID for the old swap partition with the new one from mkswap.
+Edit `/etc/fstab to replace the UUID for the old swap partition with the new one from mkswap.
