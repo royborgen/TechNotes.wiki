@@ -137,7 +137,7 @@ the next reboot or after you run partprobe(8) or kpartx(8)
 Syncing disks.
 
 me@ubuntu:~$ sudo reboot 
-
+```
 
 ## 2. Enlarging the Filesystem
 
