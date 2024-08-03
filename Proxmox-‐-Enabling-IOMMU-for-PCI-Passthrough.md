@@ -12,6 +12,7 @@ On the line `GRUB_CMDLINE_LINUX_DEFAULT`, add after the flag `quiet` two more fl
 ## 2. Update grub
 `update-grub`
 
+
 ## 3. Add the vfio modules to /etc/modules
 
 ```
@@ -21,10 +22,12 @@ vfio_pci
 vfio_virqfd
 ```
 
+
 ## 4. IOMMU interrupt remapping
 
 `echo "options vfio_iommu_type1 allow_unsafe_interrupts=1" > /etc/modprobe.d/iommu_unsafe_interrupts.conf`
 `echo "options kvm ignore_msrs=1" > /etc/modprobe.d/kvm.conf`
+
 
 ## 5: Adding GPU to VFIO
 Run this command:
@@ -53,8 +56,10 @@ Add the GPU's vendor id's to the VFIO (remember to replace the id's with your ow
 
 `echo "options vfio-pci ids=10de:1b81,10de:10f0 disable_vga=1"> /etc/modprobe.d/vfio.conf`
 
+
 ## 6. Update initramfs:
 `update-initramfs -u`
+
 
 ## 7. Reboot the PVE host
 `reboot`
