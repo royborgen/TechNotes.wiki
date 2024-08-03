@@ -2,6 +2,7 @@ This workaround allows you to connect to an Ubuntu server via RDP. The issue is 
 
 1. On your client, create a new RDP connection and save it. 
 2. Edit the `.rdp` and change the value of `use redirection server name:i:0` to `1`, like so:
+
 `use redirection server name:i:1`
 
 **For a permanent server-side fix, you would need to replace the current certificate with one that correctly matches the hostname and domain.**
