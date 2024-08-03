@@ -1,7 +1,5 @@
 This guide covers the steps to resize partitions and the filesystem on an Ubuntu system. The default installation creates three partitions: one primary (`sda1`), one extended (`sda2`), and one logical partition (`sda5`) within the extended partition used for swap. We will delete these partitions and recreate them with new sizes.
 
-## Steps
-
 ### Modify the Partition Table
 
 You can use `fdisk` to change the partition table while the system is running.
@@ -11,6 +9,7 @@ You can use `fdisk` to change the partition table while the system is running.
 2. **Delete the extended partition**
 3. **Create a new primary partition** starting at the same sector as the original, but with a larger size (leaving some space for swap)
 4. **Create a new extended partition** with a logical partition inside to hold the swap space
+
 
 ```bash
 me@ubuntu:~$ sudo fdisk /dev/sda
@@ -138,6 +137,7 @@ Syncing disks.
 
 me@ubuntu:~$ sudo reboot 
 ```
+
 
 ## Enlarging the Filesystem
 ```
