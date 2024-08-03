@@ -2,7 +2,7 @@ This guide covers the steps to resize partitions and the filesystem on an Ubuntu
 
 ## Steps
 
-### 1. Modify the Partition Table
+### Modify the Partition Table
 
 You can use `fdisk` to change the partition table while the system is running.
 
@@ -139,7 +139,7 @@ Syncing disks.
 me@ubuntu:~$ sudo reboot 
 ```
 
-## 2. Enlarging the Filesystem
+## Enlarging the Filesystem
 ```
 You can enlarge the filesystem with resize2fs on a mounted partition.
 me@ubuntu:~$ df -h
