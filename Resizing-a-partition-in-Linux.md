@@ -1,5 +1,3 @@
-# Resizing Partitions and Filesystem on Ubuntu
-
 This guide covers the steps to resize partitions and the filesystem on an Ubuntu system. The default installation creates three partitions: one primary (`sda1`), one extended (`sda2`), and one logical partition (`sda5`) within the extended partition used for swap. We will delete these partitions and recreate them with new sizes.
 
 ## Steps
