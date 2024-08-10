@@ -17,6 +17,7 @@ DisplayLink for Ubuntu is distributed in two ways:
 2. **Standalone installer**: A manual download and install, see: https://www.synaptics.com/products/displaylink-graphics/downloads/ubuntu
 
 
+
 #### Synaptics APT Repository
 
 To add the repository to your APT sources, download the "Synaptics APT Repository" package and follow the steps below to install the DisplayLink driver. **Note:** Uninstall the standalone driver version before switching to the APT method.
