@@ -1,15 +1,21 @@
 ## Problem Description
 
+
 I encountered an issue where external monitors were not working on a Thinkpad laptop when connected via a Lenovo USB-C Hybrid Dock. The laptop was able to detect the network card and USB peripherals connected to the dock, but the monitors were not being recognized.
 
+
 ## The Solution
+
 I found a software created by a company named Synaptics. Their DisplayLink software allows the computer to send video signals to multiple monitors using USB or wireless technology by converting and managing the video data in a way that can be transmitted through these connections. 
 
+
 ## Installation
+
 DisplayLink for Ubuntu is distributed in two ways:
 
 1. **From Synaptics APT repository**: This method allows for automatic updates like the rest of your system.
 2. **Standalone installer**: A manual download and install, see: https://www.synaptics.com/products/displaylink-graphics/downloads/ubuntu
+
 
 #### Synaptics APT Repository
 
