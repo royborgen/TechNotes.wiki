@@ -23,11 +23,11 @@ DisplayLink for Ubuntu is distributed in two ways:
 To add the repository to your APT sources, download the "Synaptics APT Repository" package and follow the steps below to install the DisplayLink driver. **Note:** Uninstall the standalone driver version before switching to the APT method.
 
 
-### Install the Synaptics repository keyring package
+#### Install the Synaptics repository keyring package
 `sudo apt install ./Downloads/synaptics-repository-keyring.deb`
 
-### Update your APT cache
+#### Update your APT cache
 `sudo apt update`
 
-### Proceed with the installation of the DisplayLink driver
+#### Proceed with the installation of the DisplayLink driver
 `sudo apt install displaylink-driver`
