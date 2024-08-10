@@ -1,5 +1,3 @@
-# External Monitors Issue with USB-C Dock
-
 ## Problem Description
 
 I encountered an issue where external monitors were not working on a Thinkpad laptop when connected via a Lenovo USB-C Hybrid Dock. The laptop was able to detect the network card and USB peripherals connected to the dock, but the monitors were not being recognized.
